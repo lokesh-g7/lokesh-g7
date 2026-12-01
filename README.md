@@ -346,13 +346,13 @@ rather than assuming quantum is automatically better.
 
 <img
   height="180"
-  src="https://ssw-github-profile-stats.vercel.app/api?username=lokesh-g7&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=EF93C4&icon_color=FF69B4&text_color=808080&bg_color=00000000"
+  src="./profile/stats.svg"
   alt="Lokesh G GitHub Statistics"
 />
 
 <img
   height="180"
-  src="https://ssw-github-profile-stats.vercel.app/api/top-langs/?username=lokesh-g7&layout=compact&hide_border=true&langs_count=8&title_color=EF93C4&text_color=808080&bg_color=00000000"
+  src="./profile/top-langs.svg"
   alt="Lokesh G Top Languages"
 />
 
