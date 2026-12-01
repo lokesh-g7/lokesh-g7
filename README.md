@@ -6,21 +6,15 @@
 <div align="center">
 
 <!-- 🌸 RESPONSIVE LIGHT / DARK BANNER -->
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,100:FF69B4&height=230&section=header&text=Lokesh%20G&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%2FML%20%7C%20Quantum%20Computing&descAlignY=62&descSize=18"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,100:EF93C4&height=230&section=header&text=Lokesh%20G&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%2FML%20%7C%20Quantum%20Computing&descAlignY=62&descSize=18"
-  />
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,100:FF69B4&height=230&section=header&text=Lokesh%20G&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%2FML%20%7C%20Quantum%20Computing&descAlignY=62&descSize=18"
-    width="100%"
-    alt="Lokesh G GitHub Profile Banner"
-  />
-</picture>
+<div align="center">
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,100:FF69B4&height=120&section=header"
+  width="100%"
+  alt=""
+/>
+
+</div>
 
 <br/>
 
@@ -58,14 +52,14 @@
 
 ---
 
-## 🌸 About Me
+## About Me
 
 <table align="center">
 <tr>
 
 <td width="65%" valign="middle">
 
-<h3>Hi, I'm Lokesh! 🚀</h3>
+<h3>Hi, I'm Lokesh </h3>
 
 <p>
 I'm a <strong>B.Tech Computer Science and Business Systems student</strong>
@@ -112,24 +106,31 @@ and exploring how new technologies can solve real-world problems.
 
 <br/><br/>
 
-<img
-  src="https://img.shields.io/badge/Quantum%20%2B%20AI-Exploring-EF93C4?style=for-the-badge"
-  alt="Quantum AI"
-/>
+
+<a href="#quantum-ai">
+  <img
+    src="https://img.shields.io/badge/Quantum%20%2B%20AI-Exploring-EF93C4?style=for-the-badge"
+    alt="Quantum AI"
+  />
+</a>
 
 <br/><br/>
 
-<img
-  src="https://img.shields.io/badge/Always-Learning-F8BBD0?style=for-the-badge"
-  alt="Always Learning"
-/>
+<a href="#tech-stack">
+  <img
+    src="https://img.shields.io/badge/Always-Learning-F8BBD0?style=for-the-badge"
+    alt="Always Learning"
+  />
+</a>
 
 <br/><br/>
 
-<img
-  src="https://img.shields.io/badge/Building-Projects-FF69B4?style=for-the-badge"
-  alt="Building Projects"
-/>
+<a href="#featured-projects">
+  <img
+    src="https://img.shields.io/badge/Building-Projects-FF69B4?style=for-the-badge"
+    alt="Building Projects"
+  />
+</a>
 
 </td>
 
@@ -140,7 +141,7 @@ and exploring how new technologies can solve real-world problems.
 
 <div align="center">
 
-## 🛠️ Tech Stack
+<h2 id="tech-stack">🛠️ Tech Stack</h2>
 
 ### 👨‍💻 Programming
 
@@ -185,7 +186,7 @@ and exploring how new technologies can solve real-world problems.
 
 <br/><br/>
 
-### ⚛️ Quantum Computing
+<h2 id="quantum-ai">⚛️ Quantum + AI</h2>
 
 <img
   src="https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=Qiskit&logoColor=white"
@@ -206,7 +207,7 @@ and exploring how new technologies can solve real-world problems.
 
 ---
 
-## 🚀 Featured Projects
+<h2 id="featured-projects">🚀 Selected Projects</h2>
 
 <table align="center">
 
@@ -461,7 +462,9 @@ to the "output" branch.
 
 <br/>
 
-```text
+<div align="center">
+
+<pre>
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
 ║   💻  Build it.                                          ║
@@ -471,3 +474,6 @@ to the "output" branch.
 ║   🚀  Improve it.                                        ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
+</pre>
+
+</div>
