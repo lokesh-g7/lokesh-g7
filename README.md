@@ -356,7 +356,7 @@ rather than assuming quantum is automatically better.
   alt="Lokesh G Top Languages"
 />
 
-<br/><br/>
+<br/>
 
 <img
   src="https://github-readme-streak-stats.herokuapp.com/?user=lokesh-g7&hide_border=true&background=00000000&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=EF93C4&currStreakNum=FF69B4&sideNums=FF69B4&dates=808080"
