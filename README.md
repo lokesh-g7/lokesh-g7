@@ -186,7 +186,7 @@ and exploring how new technologies can solve real-world problems.
 
 <br/><br/>
 
-<h2 id="quantum-ai">⚛️ Quantum + AI</h2>
+## ⚛️ Quantum + AI
 
 <img
   src="https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=Qiskit&logoColor=white"
@@ -298,7 +298,7 @@ Lightweight AI chatbot application with authentication, sessions, database-backe
 
 <div align="center">
 
-## ⚛️ Quantum Computing Journey
+<h2 id="quantum-ai">⚛️ Quantum Computing Journey </h2>
 
 </div>
 
