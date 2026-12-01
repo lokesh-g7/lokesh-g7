@@ -1,0 +1,44 @@
+name: Generate Profile Graphics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: lokesh-g7
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%23FF69B4&color_dots=%23F8BBD0,%23F3A6C8,%23EF93C4,%23FF69B4,%23D94F9D
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23FF69B4&color_dots=%23F8BBD0,%23F3A6C8,%23EF93C4,%23FF69B4,%23D94F9D
+
+      - name: Generate activity graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: lokesh-g7
+          options: theme=github-dark&area=true&hide_border=true&color=EF93C4&line=FF69B4&point=F8BBD0
+          output_path: dist/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish profile graphics
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          build_dir: dist
+          target_branch: output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
