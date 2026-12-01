@@ -374,7 +374,7 @@ rather than assuming quantum is automatically better.
 <br/>
 
 <img
-  src="https://raw.githubusercontent.com/lokesh-g7/lokesh-g7/output/activity-graph.svg"
+  src="https://raw.githubusercontent.com/lokesh-g7/lokesh-g7/output/activity-graph.svg?v=1"
   width="95%"
   alt="Lokesh G GitHub Activity Graph"
 />
